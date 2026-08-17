@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.tsbuildinfo
+
+# 本地密钥与环境配置（含 HF_TOKEN、DEEPSEEK_API_KEY）
+asr/.env
+backend/.env
+
+# 上传录音与运行时数据
+data/
+uploads/
+var/
+*.sqlite3
+
+# IDE / 系统
+.idea/
+.vscode/
+.DS_Store
+
+# 构建产物
+target/
+dist/
+node_modules/
+coverage/
+.env
+!.env.example
